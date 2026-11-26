@@ -1,16 +1,16 @@
 ---
 layout: default
 title: Privacy Policy
-description: "KomaPick collects no personal information. Analysis happens on your iPhone."
+description: "Stillbird collects no personal information. Analysis happens on your iPhone."
 lang: en_US
 permalink: /en/privacy/
 ---
 
-# KomaPick Privacy Policy
+# Stillbird Privacy Policy
 
 Last updated: November 9, 2026
 
-KomaPick ("the app") collects no personal information.
+Stillbird, called KomaPick in Japan ("the app"), collects no personal information.
 
 ## Information collected
 
@@ -37,7 +37,7 @@ The app does not send any of this off your iPhone, and the developer cannot see 
 
 The developer holds no information about you, so there is nothing for the developer to delete. The records on your iPhone (free saves used, purchase state, whether the first-run intro was shown) are removed when you delete the app. Photos you saved can be deleted in the Photos app. Your purchase stays with your Apple Account, so you can get it back after reinstalling with "Restore Purchase".
 
-To revoke permission to add photos, turn off Photos access for KomaPick in the Settings app.
+To revoke permission to add photos, turn off Photos access for Stillbird in the Settings app.
 
 ## In-app purchase
 

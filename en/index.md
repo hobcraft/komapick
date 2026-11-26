@@ -1,14 +1,14 @@
 ---
 layout: default
-title: KomaPick
-description: "KomaPick suggests still frames from a video and saves the ones you like to Photos. Processed on your iPhone."
+title: Stillbird
+description: "Stillbird suggests still frames from a video and saves the ones you like to Photos. Processed on your iPhone."
 lang: en_US
 permalink: /en/
 ---
 
-# KomaPick
+# Stillbird
 
-Meant to take a photo, ended up with a video? KomaPick is an iPhone app that looks through a video and lines up suggested stills, so you can save the ones you like.
+Meant to take a photo, ended up with a video? Stillbird is an iPhone app that looks through a video and lines up suggested stills, so you can save the ones you like. (In Japan, the same app is called KomaPick.)
 
 **All processing happens on your iPhone.** The app does not send your video anywhere. No settings, no account, no ads.
 
