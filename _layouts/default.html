@@ -2,7 +2,7 @@
 {%- comment -%}
   jekyll-theme-primer の default.html を元に、英語のページ（lang: en-US）だけ次を変える（2026-11-29）。
   - <html lang> をページごとに出す（テーマは site.lang の ja しか見ない版がある）
-  - 上の見出しは英語圏の名前 Stillbird で、英語のトップ /en/ に戻す
+  - 上の見出しとタブのタイトルは英語圏の名前 Stillbird で、英語のトップ /en/ に戻す
 {%- endcomment -%}
 {%- assign is_en = false -%}
 {%- if page.lang and page.lang contains "en" -%}{%- assign is_en = true -%}{%- endif -%}
@@ -17,7 +17,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+{%- if is_en %}
+    {%- if page.title == brand %}<title>{{ brand }}</title>{% else %}<title>{{ page.title }} | {{ brand }}</title>{% endif %}
+{% seo title=false %}
+{%- else %}
 {% seo %}
+{%- endif %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
   </head>
   <body>
