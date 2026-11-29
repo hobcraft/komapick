@@ -2,7 +2,7 @@
 layout: default
 title: Stillbird
 description: "Stillbird suggests still frames from a video and saves the ones you like to Photos. Processed on your iPhone."
-lang: en_US
+lang: en-US
 permalink: /en/
 ---
 

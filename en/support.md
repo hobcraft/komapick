@@ -2,7 +2,7 @@
 layout: default
 title: Support
 description: "Support and frequently asked questions for Stillbird, the iPhone app that suggests stills from your videos."
-lang: en_US
+lang: en-US
 permalink: /en/support/
 ---
 

@@ -2,7 +2,7 @@
 layout: default
 title: Privacy Policy
 description: "Stillbird collects no personal information. Analysis happens on your iPhone."
-lang: en_US
+lang: en-US
 permalink: /en/privacy/
 ---
 
