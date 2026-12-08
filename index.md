@@ -4,6 +4,8 @@ title: KomaPick
 permalink: /
 ---
 
+[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
+
 # KomaPick
 
 写真を撮りたかったのに、動画だった。そんな動画から、写真にしたい1枚の候補を自動で並べる iPhone アプリです。
@@ -33,3 +35,5 @@ iOS 26.0 以上の iPhone。
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
 - [English]({{ site.baseurl }}/en/)
+
+<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

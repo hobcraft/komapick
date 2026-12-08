@@ -6,6 +6,8 @@ lang: en-US
 permalink: /en/
 ---
 
+[← All apps by hobcraft](https://hobcraft.github.io/en/)
+
 # Stillbird
 
 Meant to take a photo, ended up with a video? Stillbird is an iPhone app that looks through a video and lines up suggested stills, so you can save the ones you like. (In Japan, the same app is called KomaPick.)
@@ -35,3 +37,5 @@ iPhone with iOS 26.0 or later.
 - [Support and FAQ]({{ site.baseurl }}/en/support/)
 - [Privacy Policy]({{ site.baseurl }}/en/privacy/)
 - [日本語のページ]({{ site.baseurl }}/)
+
+<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
