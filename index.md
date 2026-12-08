@@ -12,14 +12,6 @@ permalink: /
 
 **処理はすべて iPhone の中で行います。** 本アプリが動画を送信することはありません。設定もアカウント登録も広告もありません。
 
-<div class="shots">
-  <img src="{{ site.baseurl }}/assets/01_candidates.png" alt="" loading="lazy">
-  <img src="{{ site.baseurl }}/assets/02_choose.png" alt="" loading="lazy">
-  <img src="{{ site.baseurl }}/assets/04_share.png" alt="" loading="lazy">
-</div>
-
-ほかの画面は [App Store](https://apps.apple.com/jp/app/id6838744439) で見られます。
-
 ## できること
 
 - 動画を選ぶと、自動でベストショットの候補を並べます（短い動画は少なめ、最大 30 枚）
