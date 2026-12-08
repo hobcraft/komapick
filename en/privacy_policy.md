@@ -8,8 +8,6 @@ permalink: /en/privacy/
 
 # Stillbird Privacy Policy
 
-Last updated: November 9, 2026
-
 Stillbird, called KomaPick in Japan ("the app"), collects no personal information.
 
 ## Information collected
@@ -49,10 +47,12 @@ There is nothing to share, since the app sends no information anywhere.
 
 ## Changes to this policy
 
-If this policy changes, this page is updated along with the date above.
+If this policy changes, this page is updated along with the date below.
 
 ## Contact
 
 Provided by hobcraft.
 
 Questions about this policy can be sent through the [support page]({{ site.baseurl }}/en/support/).
+
+Last updated: November 9, 2026
