@@ -14,6 +14,14 @@ Meant to take a photo, ended up with a video? Stillbird is an iPhone app that lo
 
 **All processing happens on your iPhone.** The app does not send your video anywhere. No settings, no account, no ads.
 
+<div class="shots">
+  <img src="{{ site.baseurl }}/assets/en/01_candidates.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/en/02_choose.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/en/04_share.png" alt="" loading="lazy">
+</div>
+
+See more screens on the [App Store](https://apps.apple.com/us/app/id6838744439).
+
 ## What it does
 
 - Looks through the video you choose and lines up suggested best shots (fewer for short videos, up to 30)
